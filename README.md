@@ -4,7 +4,7 @@
 Developed an interactive Amazon Sales Dashboard in Excel to analyze sales, orders, quantity, ratings, delivery, product and category performance. The dashboard includes KPIs, monthly sales trends, state-wise and payment analysis, and interactive filters to support data-driven business decisions.
 
 ## Project Preview
-![Project Preview](Data.png)
+![Project Preview](Dashboard.png)
 
 ## Project Overview
 
